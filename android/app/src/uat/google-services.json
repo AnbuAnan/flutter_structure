@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "552694172931",
+    "project_id": "surgtest-dev",
+    "storage_bucket": "surgtest-dev.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:552694172931:android:285f2e5250bd313c3aed36",
+        "android_client_info": {
+          "package_name": "tech.vgts.surgtest.uat"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDB53RqHSfo-1EhO8XKSODowWB9FOWutcQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

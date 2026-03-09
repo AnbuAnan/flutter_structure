@@ -1,0 +1,127 @@
+name: surgtest
+description: "A new Flutter project."
+
+publish_to: none
+
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.3.1 <4.0.0'
+
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+# Netwrok 
+  http: ^1.2.1
+  dio: ^5.4.2+1
+  pretty_dio_logger: ^1.3.1
+  awesome_dio_interceptor: ^1.2.0
+
+
+  equatable: ^2.0.5
+
+#Navigation
+  go_router: ^13.2.2
+
+#UI & DESIGN
+  flutter_native_splash: ^2.4.0
+  cupertino_icons: ^1.0.6
+  responsive_framework: ^1.4.0
+  easy_refresh: ^3.3.4
+  flutter_typeahead: ^5.2.0
+  flutter_keyboard_visibility: ^6.0.0
+  smooth_page_indicator: ^1.1.0
+  dotted_border: ^2.1.0
+  font_awesome_flutter: ^10.7.0
+  auto_size_text: ^3.0.0
+  loading_animation_widget: ^1.2.1
+  avoid_keyboard: ^0.3.0
+  flutter_linkify: ^6.0.0
+  fluttertoast: ^8.2.4
+  shimmer: ^3.0.0
+  draggable_fab: ^0.1.4
+  persistent_bottom_nav_bar_v2: ^5.2.0
+  material_design_icons_flutter: ^7.0.7296
+  pinput: ^4.0.0
+
+
+#UTILS
+  intl: ^0.18.1
+  package_info_plus: ^4.2.0
+  device_info_plus: ^10.0.1
+  connectivity_plus: ^6.0.1
+  flutter_styled_toast: ^2.2.1
+  shared_preferences: ^2.2.2
+  uuid: ^4.3.3
+  cached_network_image: ^3.3.1
+  event_bus: ^2.0.0
+  flutter_secure_storage: ^9.0.0
+  flutter_staggered_animations: ^1.1.1
+  url_launcher: ^6.2.5
+  flutter_launcher_icons: ^0.13.1
+  flutter_svg: ^2.0.10+1
+  flutter_screenutil: ^5.9.0
+  ansicolor: ^2.0.2
+  readmore: ^3.0.0
+
+# LOGGING
+  sentry_flutter: ^7.18.0
+  sentry_logging: ^7.18.0
+  logging: ^1.2.0
+  mixpanel_flutter: ^2.2.0
+
+
+# STATE MANAGMENT
+  flutter_riverpod: ^2.5.1
+  riverpod_annotation: ^2.3.5
+
+# Firebase Services
+  firebase_core: ^2.27.2
+  firebase_analytics: ^10.9.0
+  firebase_crashlytics: ^3.4.20
+  firebase_remote_config: ^4.3.19
+  firebase_performance: ^0.9.3+19
+
+
+  # Custom Plugin
+  vgts_plugin:
+    git:
+      url: https://github.com/gopikrishnavgts/vgts_plugin.git
+      ref: "146e13c8fcbdb5fb9df51d32362a8d39cc596b17"
+  
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  build_runner: ^2.4.9  
+  riverpod_generator: ^2.4.0
+
+
+flutter_native_splash:
+  color: "5464FD"
+
+flutter:
+
+  uses-material-design: true
+
+  assets:
+    - assets/images/
+    - assets/svg/
+    - assets/animations/
+    - assets/gif/
+
+
+  fonts:
+    - family: Inter
+      fonts:
+        - asset: assets/fonts/Inter-Regular.ttf
+          weight: 400
+        - asset: assets/fonts/Inter-Medium.ttf
+          weight: 500
+        - asset: assets/fonts/Inter-Semibold.ttf
+          weight: 600
+        - asset: assets/fonts/Inter-Bold.ttf
+          weight: 700
